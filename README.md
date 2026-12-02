@@ -42,15 +42,6 @@ I enjoy experimenting with technology, learning new things, and building project
   <img src="https://skillicons.dev/icons?i=linux,arch,bash,git,github,vscode" />
 </p>
 
-## GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Davidrazi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davidrazi&layout=compact&hide_border=true&theme=transparent" />
-
-</div>
 
 ## Contribution Activity
 
